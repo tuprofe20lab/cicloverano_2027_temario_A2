@@ -70,6 +70,34 @@ body{background:#ebe1fa}.hero{position:relative;overflow:hidden;background:radia
 @media(max-width:650px){.hero h1,.hero .eyebrow,.hero>p:not(.eyebrow),.hero .jump,.hero-schedule,.focus-conamat{max-width:none}.hero .orbits{bottom:auto;top:10px;right:8px;width:clamp(96px,31%,152px)}.hero .orbits .symbol{width:26px;height:26px;font-size:.94rem}.hero h1{max-width:65%}.hero .eyebrow{max-width:65%}}
 @media(max-width:355px){.hero .orbits{width:92px}.hero h1{font-size:2.25rem}.turns span{font-size:.8rem}}
 @media(prefers-reduced-motion:reduce){.orbit-track{animation:none!important}}
+
+/* Aula 2 · identidad Sol y Mar */
+:root{--ink:#123932;--quiet:#3f5d54;--navy:#0b473d;--blue:#a13b2b;--royal:#075749;--teal:#08705e;--aqua:#a1f2cc;--gold:#ffd86a;--line:#c8ddd0;--paper:#fffaf0;--shadow:0 10px 24px #16453713}
+body{background:#f4ead3}.wrap{background:#fffaf0}
+.hero{background:#075345}
+.hero::before{background:radial-gradient(ellipse at 87% 10%,#fff088ab 0%,#ffd35b55 24%,transparent 48%),radial-gradient(ellipse at 87% 89%,#38e3b647 0%,transparent 54%),linear-gradient(135deg,#073b32 9%,#08634d 57%,#1a8b6b 100%);background-size:120% 120%;animation:tideLight 12s ease-in-out infinite alternate}
+.hero h1 small{color:#ffe285}.hero .hero-intro{text-shadow:0 1px 3px #07372c}
+.hero-schedule{background:#07382ff5;border-color:#b8f5cc90;box-shadow:0 8px 20px #052d274a}
+.turns li:first-child{background:#ffe087;color:#3c2b12}.turns li:nth-child(2){background:#a9eed1;color:#103c33}
+.hero-schedule .cycle-dates{color:#e3fff1}
+.focus-conamat>span{background:#ffac89;color:#51241e}.focus-conamat strong{color:#ffe285}.focus-conamat small{color:#e4fff0}
+.hero .jump a{background:#e7fff1;color:#103d34;border-color:transparent;transition:transform .2s,background .2s}.hero .jump a:last-child{background:#ffc0a6;color:#57281e}.hero .jump a:hover{background:#fff1b9;transform:translateY(-3px)}
+.motion-toggle{background:#063a31;border-color:#b5f2d37e;z-index:2}
+.hero-surf{position:absolute!important;z-index:0!important;bottom:0;left:0;width:100%;height:55px;pointer-events:none;overflow:hidden}
+.surf-back,.surf-front{transform-box:fill-box;transform-origin:center;animation:surfRoll 6s ease-in-out infinite alternate}
+.surf-front{animation-delay:-3s;animation-duration:5s}.hero.paused .surf-back,.hero.paused .surf-front{animation-play-state:paused}
+.hero .robot-a2{animation-name:robotSurf;transform-origin:50% 58%}.hero .symbol{background:#083b31f5;border-color:#c4ffddad;box-shadow:0 6px 14px #0d413a7a}.hero .sym2{color:#ffe083}.hero .sym4{color:#ffbf9f}
+.course,.lab{border-color:var(--line)}.course:nth-of-type(n) .course-icon{background:#e4f7eb;color:#0b634f}.course:nth-of-type(2n) .course-icon{background:#fff0cc;color:#805111}.course:nth-of-type(3n) .course-icon{background:#ffe4d9;color:#893528}
+.weekgrid details{border-color:#c8ddd0}.weekgrid small,.weekdays li span{color:#176153}.weekdays li{background:#eef9ef;border-left-color:#159d80;color:#284d43}.weekdays li:nth-child(2){border-left-color:#dd785f}.weekdays li:nth-child(3){border-left-color:#dda323}.weekdays strong{color:#123932}
+.exercise{background:linear-gradient(145deg,#fff3d7,#fff 61%);border-color:#e7d9bc}#crumb,.pager span{color:#81503a}
+.filters button,.visualctl{background:#eaf8ee;border-color:#c3ded0;color:#135144} .filters button[aria-pressed=true],.visualctl[aria-pressed=true]{background:#116657;border-color:#116657;color:white}
+#options button[aria-pressed=true]:not(.bad):not(.good){outline-color:#11725a;background:#ddf3e6;color:#124639}
+progress,.vcontrol input{accent-color:#08765e}.vcontrol{color:#174d42}.viz{background:#113e36}.foot{background:#e9f5eb}
+.course,.weekgrid details{transition:box-shadow .22s,border-color .22s}.course:hover,.weekgrid details:hover{box-shadow:0 5px 14px #146c5425;border-color:#80bca5}
+@keyframes tideLight{from{background-position:5% 10%}to{background-position:85% 68%}}
+@keyframes surfRoll{from{transform:translateX(-3%) translateY(3px)}to{transform:translateX(4%) translateY(-5px)}}
+@keyframes robotSurf{0%,100%{transform:translate(-5px,5px) rotate(-6deg)}43%{transform:translate(6px,-9px) rotate(5deg)}68%{transform:translate(3px,-6px) rotate(2deg)}}
+@media(prefers-reduced-motion:reduce){.hero::before,.hero .robot-a2,.hero .surf-back,.hero .surf-front{animation:none!important}.hero .jump a:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -96,7 +124,7 @@ body{background:#ebe1fa}.hero{position:relative;overflow:hidden;background:radia
 <circle cx="252" cy="51" r="17" fill="#ffcf48"/>
 <path d="M13 206q22-16 44 0t44 0 44 0 44 0 44 0 44 0v22H13Z" fill="#3adcdf" opacity=".65"/>
 <path d="M20 221q20-12 40 0t40 0 40 0 40 0 40 0 40 0" fill="none" stroke="#b3ffeb" stroke-width="3" stroke-linecap="round"/>
-<ellipse cx="157" cy="224" rx="66" ry="10" fill="#221d6b" opacity=".35"/>
+<ellipse cx="157" cy="224" rx="66" ry="10" fill="#044c3e" opacity=".35"/>
 <g stroke="#16265b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
 <path d="M113 171q-21 5-36-9m113 6q20 0 33-18M135 202l-2 13m35-13 4 13" fill="none" stroke="#d5fff3" stroke-width="11"/>
 <path d="M123 212h16l3 12h-26q-1-9 7-12Zm44 0h14q7 3 7 12h-26Z" fill="#ffb340"/>
@@ -107,7 +135,7 @@ body{background:#ebe1fa}.hero{position:relative;overflow:hidden;background:radia
 <rect x="87" y="97" width="25" height="38" rx="10" fill="#a4ffd9"/>
 <rect x="194" y="97" width="25" height="38" rx="10" fill="#a4ffd9"/>
 <rect x="101" y="67" width="103" height="84" rx="28" fill="url(#shell-robot)"/>
-<rect x="113" y="91" width="80" height="47" rx="15" fill="#172659" stroke-width="3"/>
+<rect x="113" y="91" width="80" height="47" rx="15" fill="#123e37" stroke-width="3"/>
 <path d="M128 113q5-8 10 0m29 0q5-8 10 0m-31 7q7 8 14 0" stroke="#82ffd4" stroke-width="4" fill="none"/>
 <path d="M98 88q0-27 29-32l26 1q26 3 38 19l23 1q12 3 5 10Z" fill="url(#sun-robot)"/>
 <path d="M167 63q8 5 12 13" fill="none" stroke="#fff1ad" stroke-width="4"/>
@@ -122,6 +150,10 @@ body{background:#ebe1fa}.hero{position:relative;overflow:hidden;background:radia
 </svg>
  <span class="symbol sym1"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac12</annotation></semantics></math></span></span><span class="symbol sym2"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>×</mo></mrow><annotation encoding="application/x-tex">\times</annotation></semantics></math></span></span><span class="symbol sym3"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∠</mi></mrow><annotation encoding="application/x-tex">\angle</annotation></semantics></math></span></span><span class="symbol sym4"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>÷</mo></mrow><annotation encoding="application/x-tex">\div</annotation></semantics></math></span></span>
 </div>
+<svg class="hero-surf" aria-hidden="true" viewBox="0 0 1200 65" preserveAspectRatio="none" focusable="false">
+ <path class="surf-back" fill="#69ead1" opacity=".36" d="M-90 44Q40 7 185 33T450 31T710 32T970 29T1290 32V74H-90Z"/>
+ <path class="surf-front" fill="#ffe198" opacity=".68" d="M-90 60Q30 40 170 55T430 52T690 53T950 49T1290 51V74H-90Z"/>
+</svg>
 <button type="button" class="motion-toggle" id="motion-toggle" aria-pressed="false">Pausar movimiento</button>
 </header>
 <main class="pad">
